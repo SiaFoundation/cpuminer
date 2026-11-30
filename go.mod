@@ -3,7 +3,7 @@ module go.sia.tech/cpuminerd
 go 1.26.0
 
 require (
-	go.sia.tech/core v0.21.8
+	go.sia.tech/core v0.21.9
 	go.sia.tech/walletd/v2 v2.16.1
 	go.uber.org/zap v1.28.0
 	lukechampine.com/frand v1.5.1
@@ -23,8 +23,8 @@ require (
 	go.sia.tech/mux v1.5.4 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	golang.org/x/arch v0.0.0-20210923205945-b76863e36670 // indirect
-	golang.org/x/crypto v0.58.0 // indirect
+	golang.org/x/crypto v0.59.0 // indirect
 	golang.org/x/exp v0.0.0-20240506185415-9bf2ced13842 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/tools v0.52.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/tools v0.53.0 // indirect
 )
