@@ -3,7 +3,7 @@ module go.sia.tech/cpuminerd
 go 1.26.0
 
 require (
-	go.sia.tech/core v0.21.9
+	go.sia.tech/core v0.22.1
 	go.sia.tech/walletd/v2 v2.16.1
 	go.uber.org/zap v1.28.0
 	lukechampine.com/frand v1.5.1
